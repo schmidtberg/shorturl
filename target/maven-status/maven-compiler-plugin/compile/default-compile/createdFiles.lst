@@ -1,0 +1,5 @@
+myapp\ShortUrlController.class
+myapp\ShortUrl.class
+myapp\CreateRequest.class
+myapp\ShortUrlService.class
+myapp\ShortUrlServiceApplication.class
